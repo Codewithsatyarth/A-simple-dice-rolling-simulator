@@ -1,0 +1,21 @@
+# In this python program , we are going to create a simple dice rolling simulator. So lets begin!
+
+import random
+
+print("Welcome to the Dice Rolling Simulator!")
+print("Press 'r' to roll the dice or 'q' to quit.")
+while True:
+    user_input = input("Your choice: ").lower()
+    if user_input == 'r':
+        dice_roll = random.randint(1, 6)
+        print(f"You rolled a {dice_roll}!")
+    elif user_input == 'q':
+        print("Thank you for using the Dice Rolling Simulator. Goodbye!")
+        break
+    else:
+        print("Invalid input. Please press 'r' to roll the dice or 'q' to quit.")
+
+# This program uses the random module to simulate rolling a six-sided dice.
+
+#If you love this python program then please give a star to my repository on GitHub , and feel free to share it with friends!
+
